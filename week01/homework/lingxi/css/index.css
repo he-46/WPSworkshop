@@ -1,0 +1,240 @@
+:root {
+  --bg: #f9fafb;
+  --text: #1f2937;
+  --card-bg: rgba(255, 255, 255, 0.75);
+  --border: rgba(229, 231, 235, 0.5);
+  --user-bg: linear-gradient(135deg, #3b82f6, #6366f1);
+  --ai-bg: rgba(243, 244, 246, 0.9);
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --radius-lg: 1.25rem;
+  --radius-full: 9999px;
+}
+
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --card-bg: rgba(30, 41, 59, 0.7);
+  --border: rgba(59, 68, 95, 0.4);
+  --user-bg: linear-gradient(135deg, #60a5fa, #a78bfa);
+  --ai-bg: rgba(30, 41, 59, 0.85);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.4s ease;
+}
+
+.gradient-title {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 800;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin: 3rem 1rem 1rem;
+  letter-spacing: -0.025em;
+}
+
+.welcome {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  /*固定 2 列，实现 2*2 布局 */
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 700px; /* 调整为适配 2*2 的适中宽度 */
+  width: 90%;
+  margin: 2rem auto;
+}
+
+.card, .card1, .card2, .card3 {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card:hover, .card1:hover, .card2:hover, .card3:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: var(--shadow-md);
+}
+
+.card { color: #7c2d12; background: linear-gradient(135deg, #fef3c7, #fcd34d); }
+.card1 { color: #1e40af; background: linear-gradient(135deg, #bfdbfe, #93c5fd); }
+.card2 { color: #14532d; background: linear-gradient(135deg, #d1fae5, #6ee7b7); }
+.card3 { color: #991b1b; background: linear-gradient(135deg, #fecaca, #f87171); }
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.messages {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.message {
+  max-width: 80%;
+  padding: 1rem 1.25rem;
+  border-radius: 1.25rem;
+  line-height: 1.6;
+  position: relative;
+  animation: fadeIn 0.4s ease;
+}
+
+.user {
+  align-self: flex-end;
+  background: var(--user-bg);
+  color: white;
+  border-bottom-right-radius: 0.5rem;
+}
+
+.ai {
+  align-self: flex-start;
+  background: var(--ai-bg);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 0.5rem;
+}
+
+.input-area {
+  padding: 1rem 1.5rem;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  padding: 0.5rem 1rem;
+  backdrop-filter: blur(12px);
+}
+
+#input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1.05rem;
+  resize: none;
+  max-height: 160px;
+  line-height: 1.5;
+}
+
+.upload-btn {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #6b7280;
+  padding: 0.5rem;
+  transition: color 0.2s;
+}
+
+.upload-btn:hover { color: #3b82f6; }
+
+#send {
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  color: white;
+  border: none;
+  border-radius: var(--radius-full);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#send:hover:not(:disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+#send:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.controls {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover { background: rgba(255,255,255,0.15); }
+
+/* 动画 */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* 代码块美化 */
+pre {
+  background: rgba(0,0,0,0.05);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  position: relative;
+  overflow-x: auto;
+}
+
+[data-theme="dark"] pre { background: rgba(255,255,255,0.08); }
+
+.copy-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.hidden { display: none !important; }

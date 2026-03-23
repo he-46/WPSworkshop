@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>灵犀 AI 对话助手</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" media="(prefers-color-scheme: dark)" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+
+<div id="welcome" class="welcome">
+  <h1 class="gradient-title">灵犀 AI</h1>
+  <p>问我任何问题，我来帮你解答～</p>
+  <div class="cards">
+    <div class="card" data-prompt="我是一名前端开发初学者，如何提升相关技能？">📧 提升技能</div>
+    <div class="card1" data-prompt="有哪些平价又新颖的礼物适合送给朋友？">🎁 推荐礼物</div>
+    <div class="card2" data-prompt="准备一个人在家里举办大型派对，需要准备些什么？">🍾 举办派对</div>
+    <div class="card3" data-prompt="带小朋友野餐有什么需要注意的？">🏕️ 野餐注意事项</div>
+  </div>
+</div>
+
+<div id="chat" class="chat hidden">
+  <div id="messages" class="messages"></div>
+</div>
+
+<div class="input-area">
+  <div class="input-wrapper">
+    <textarea id="input" rows="1" placeholder="问我任何问题... (Shift + Enter 换行)"></textarea>
+    <label class="upload-btn">
+      <input type="file" id="imageUpload" accept="image/*" hidden />
+      📎
+    </label>
+    <button id="send" disabled>发送</button>
+  </div>
+  <div class="controls">
+    <button id="clear">返回</button>
+    <button id="toggleTheme">切换主题</button>
+  </div>
+</div>
+
+<!-- 第三方库（CDN方式，作业允许相对路径外引用常见库） -->
+ <!-- markdown解析 -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<!-- 代码高亮 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

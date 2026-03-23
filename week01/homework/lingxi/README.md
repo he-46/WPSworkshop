@@ -20,6 +20,81 @@
 - 连续多轮对话（上下文保持）
 - 清空对话后回到欢迎页
 
+## 开发任务索引（已完成任务清单）
+
+1. **欢迎页设计与交互**
+   - 渐变标题 + 副标题 slogan
+   - 2×2 网格布局的四张示例卡片（提升技能、推荐礼物、举办派对、野餐注意事项）
+   - 点击卡片自动触发对应提示词发送
+
+2. **聊天界面切换与状态管理**
+   - 欢迎页 → 聊天页的无缝切换（隐藏/显示逻辑）
+   - 清空对话后优雅返回欢迎页，并重置所有状态（输入框、历史、按钮禁用等）
+
+3. **核心对话功能**
+   - 纯文字对话（支持 Shift+Enter 换行）
+   - 实时流式回复（打字机效果）
+   - Markdown 渲染 + 代码高亮（marked + highlight.js）
+   - 代码块复制按钮
+
+4. **多模态（图文对话）支持**
+   - 附件上传按钮（图片）
+   - 图片 base64 编码后发送给视觉模型
+   - 支持“请描述这张图片”或混合提问
+
+5. **主题切换（深色/浅色模式）**
+   - 深浅主题完整适配（背景、文字、卡片、气泡、输入框）
+   - 使用 CSS 变量 + localStorage 持久化
+
+6. **API Key 安全管理**
+   - 首次使用弹出输入框
+   - 使用 localStorage 本地保存（不上传服务器）
+
+7. **用户体验优化**
+   - 输入框自动高度自适应
+   - 发送按钮禁用状态判断
+   - 消息自动滚动到底部
+   - AbortController 支持中止生成
+   - 玻璃态（backdrop-filter: blur） + 现代阴影/动画
+
+8. **错误处理与健壮性**
+   - API 错误友好提示
+   - 流式回复异常捕获
+   - 空输入/无 Key 时的引导
+
+## 核心技术实现（关键逻辑思路简述）
+
+1. **流式回复 + Markdown 实时渲染**
+   - 使用 `fetch` + `ReadableStream` 读取阿里云百炼兼容 OpenAI 的 SSE 流
+   - 每收到一个 delta，就追加到 `fullText`，然后 `marked.parse(fullText)` 更新 DOM
+   - 实时调用 `hljs.highlightAll()` 和添加复制按钮，实现丝滑打字机 + 代码美化
+
+2. **多模态模型动态切换**
+   - 判断消息是否带图片 base64：
+     - 无图 → 调用 `qwen-plus`（纯文本模型）
+     - 有图 → 调用 `qwen-vl-plus`（视觉模型）
+   - 消息格式统一为 OpenAI 兼容的 `messages` 数组，图片以 `data:image/...;base64,...` 形式放入 content 数组
+
+3. **对话历史管理**
+   - `messagesHistory` 数组维护系统提示 + 所有用户/AI 消息
+   - 每次发送时带上完整历史，确保上下文连贯
+   - 清空对话时重置为仅含系统提示
+
+4. **主题切换与玻璃态**
+   - CSS 变量（`--bg`、`--text` 等） + `data-theme` 属性切换
+   - 使用 `backdrop-filter: blur(12px)` + 半透明白色/黑色背景实现玻璃态
+   - `localStorage` 保存用户偏好，下次打开自动恢复
+
+5. **卡片交互与欢迎页 → 聊天页切换**
+   - 卡片用 `data-prompt` 属性存储提示词，点击直接调用 `sendMessage(prompt)`
+   - 首次发送消息时强制 `welcome.classList.add("hidden"); chat.classList.remove("hidden");`
+   - 返回按钮清空消息、重置历史、恢复欢迎页
+
+6. **AbortController 中止生成**
+   - 每次请求前创建 `new AbortController()`
+   - fetch 时传入 `signal: abortController.signal`
+   - 清空或新请求时调用 `abortController?.abort()`，避免旧请求干扰
+
 ## 开发中遇到的主要问题
 
 ### 问题 1：模型没有连续对话能力（每次回答都像失忆）

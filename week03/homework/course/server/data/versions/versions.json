@@ -1,0 +1,1051 @@
+{
+  "versions": [
+    {
+      "id": "2026-04-06_1316_update_student___",
+      "timestamp": "2026-04-06T13:16:43.401Z",
+      "file": "2026-04-06_1316_update_student___.db",
+      "size": 32768,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 21,
+      "record_name": "丁真",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 21,
+          "name": "丁真",
+          "student_no": "11",
+          "class_name": "11",
+          "phone": "18932350380",
+          "email": "2890966805@qq.com",
+          "status": "active",
+          "course_ids": [
+            11
+          ],
+          "created_at": "2026-04-06 13:16:37",
+          "updated_at": "2026-04-06 13:16:37"
+        },
+        "after": {
+          "id": 21,
+          "name": "丁真",
+          "student_no": "11",
+          "class_name": "11",
+          "phone": "18932350380",
+          "email": "2890966805@qq.com",
+          "status": "active",
+          "course_ids": [
+            11,
+            9
+          ],
+          "created_at": "2026-04-06 13:16:37",
+          "updated_at": "2026-04-06 13:16:43"
+        }
+      },
+      "description": "更新学生信息: 丁真 (11)"
+    },
+    {
+      "id": "2026-04-06_1316_create_student___",
+      "timestamp": "2026-04-06T13:16:37.944Z",
+      "file": "2026-04-06_1316_create_student___.db",
+      "size": 32768,
+      "operation": "create_student",
+      "table": "students",
+      "record_id": 21,
+      "record_name": "丁真",
+      "user": "admin",
+      "changes": {
+        "before": null,
+        "after": {
+          "id": 21,
+          "name": "丁真",
+          "student_no": "11",
+          "class_name": "11",
+          "phone": "18932350380",
+          "email": "2890966805@qq.com",
+          "status": "active",
+          "course_ids": [
+            11
+          ],
+          "created_at": "2026-04-06 13:16:37",
+          "updated_at": "2026-04-06 13:16:37"
+        }
+      },
+      "description": "创建新学生: 丁真 (11)"
+    },
+    {
+      "id": "2026-04-06_1316_delete_course_React_____",
+      "timestamp": "2026-04-06T13:16:12.130Z",
+      "file": "2026-04-06_1316_delete_course_React_____.db",
+      "size": 32768,
+      "operation": "delete_course",
+      "table": "courses",
+      "record_id": 1,
+      "record_name": "React 基础入门",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "React 基础入门",
+          "description": "从零开始学习 React 框架，掌握组件化开发思想",
+          "instructor": "张老师",
+          "cover": "",
+          "category": "前端开发",
+          "status": "draft",
+          "student_count": 5,
+          "lesson_count": 12,
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-06 13:16:06"
+        },
+        "after": null
+      },
+      "description": "删除课程: React 基础入门"
+    },
+    {
+      "id": "2026-04-06_1316_update_course_React_____",
+      "timestamp": "2026-04-06T13:16:06.150Z",
+      "file": "2026-04-06_1316_update_course_React_____.db",
+      "size": 32768,
+      "operation": "update_course",
+      "table": "courses",
+      "record_id": 1,
+      "record_name": "React 基础入门",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "React 基础入门",
+          "description": "从零开始学习 React 框架，掌握组件化开发思想",
+          "instructor": "张老师",
+          "cover": "",
+          "category": "前端开发",
+          "status": "published",
+          "student_count": 5,
+          "lesson_count": 12,
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-03 04:58:40"
+        },
+        "after": {
+          "id": 1,
+          "name": "React 基础入门",
+          "description": "从零开始学习 React 框架，掌握组件化开发思想",
+          "instructor": "张老师",
+          "cover": "",
+          "category": "前端开发",
+          "status": "draft",
+          "student_count": 5,
+          "lesson_count": 12,
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-06 13:16:06"
+        }
+      },
+      "description": "更新课程: React 基础入门"
+    },
+    {
+      "id": "2026-04-06_1233_update_student____",
+      "timestamp": "2026-04-06T12:33:34.494Z",
+      "file": "2026-04-06_1233_update_student____.db",
+      "size": 32768,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864937300",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            5,
+            6
+          ],
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-06 12:33:22"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864937300",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            5,
+            6
+          ],
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-06 12:33:34"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-06_1233_update_student____",
+      "timestamp": "2026-04-06T12:33:22.659Z",
+      "file": "2026-04-06_1233_update_student____.db",
+      "size": 32768,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864937300",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            5,
+            6
+          ],
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-03 04:58:40"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864937300",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            5,
+            6
+          ],
+          "created_at": "2026-04-03 04:58:40",
+          "updated_at": "2026-04-06 12:33:22"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-06_1146_restore_database______2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____",
+      "timestamp": "2026-04-06T11:46:30.083Z",
+      "file": "2026-04-06_1146_restore_database______2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____.db",
+      "size": 32768,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____ (原操作: restore_database - 恢复到版本2026-04-03_0457_restore_database______2026-04-03_0457_update_student____)"
+    },
+    {
+      "id": "2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____",
+      "timestamp": "2026-04-03T05:23:03.952Z",
+      "file": "2026-04-03_0523_restore_database______2026-04-03_0457_restore_database______2026-04-03_0457_update_student____.db",
+      "size": 32768,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0457_restore_database______2026-04-03_0457_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0457_restore_database______2026-04-03_0457_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0457_restore_database______2026-04-03_0457_update_student____ (原操作: restore_database - 恢复到版本2026-04-03_0457_update_student____)"
+    },
+    {
+      "id": "2026-04-03_0457_restore_database______2026-04-03_0457_update_student____",
+      "timestamp": "2026-04-03T04:57:27.491Z",
+      "file": "2026-04-03_0457_restore_database______2026-04-03_0457_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0457_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0457_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0457_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0457_update_student____",
+      "timestamp": "2026-04-03T04:57:23.428Z",
+      "file": "2026-04-03_0457_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13869250725",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            12,
+            5,
+            9
+          ],
+          "created_at": "2026-04-03 04:56:56",
+          "updated_at": "2026-04-03 04:56:56"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13869250725",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            5,
+            12
+          ],
+          "created_at": "2026-04-03 04:56:56",
+          "updated_at": "2026-04-03 04:57:23"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0327_restore_database______2026-04-03_0327_update_student____",
+      "timestamp": "2026-04-03T03:27:36.162Z",
+      "file": "2026-04-03_0327_restore_database______2026-04-03_0327_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0327_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0327_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0327_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0327_update_student____",
+      "timestamp": "2026-04-03T03:27:36.146Z",
+      "file": "2026-04-03_0327_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13816693267",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            3,
+            9
+          ],
+          "created_at": "2026-04-03 03:21:31",
+          "updated_at": "2026-04-03 03:27:35"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13816693267",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            3,
+            9
+          ],
+          "created_at": "2026-04-03 03:21:31",
+          "updated_at": "2026-04-03 03:27:36"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0327_update_student____",
+      "timestamp": "2026-04-03T03:27:35.130Z",
+      "file": "2026-04-03_0327_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13816693267",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            3,
+            9
+          ],
+          "created_at": "2026-04-03 03:21:31",
+          "updated_at": "2026-04-03 03:21:31"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13816693267",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            3,
+            9
+          ],
+          "created_at": "2026-04-03 03:21:31",
+          "updated_at": "2026-04-03 03:27:35"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0309_restore_database______2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T03:09:32.956Z",
+      "file": "2026-04-03_0309_restore_database______2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0241_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0241_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0241_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0246_restore_database______2026-04-03_0246_restore_database______2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T02:46:32.795Z",
+      "file": "2026-04-03_0246_restore_database______2026-04-03_0246_restore_database______2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0246_restore_database______2026-04-03_0241_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0246_restore_database______2026-04-03_0241_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0246_restore_database______2026-04-03_0241_update_student____ (原操作: restore_database - 恢复到版本2026-04-03_0241_update_student____)"
+    },
+    {
+      "id": "2026-04-03_0246_restore_database______2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T02:46:09.166Z",
+      "file": "2026-04-03_0246_restore_database______2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0241_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0241_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0241_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T02:41:32.822Z",
+      "file": "2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:41:15"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:41:32"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0241_restore_database______2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T02:41:25.990Z",
+      "file": "2026-04-03_0241_restore_database______2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0241_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0241_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0241_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0241_restore_database______2026-04-03_0239_restore_database______2026-04-03_0233_update_student____",
+      "timestamp": "2026-04-03T02:41:20.968Z",
+      "file": "2026-04-03_0241_restore_database______2026-04-03_0239_restore_database______2026-04-03_0233_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0239_restore_database______2026-04-03_0233_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0239_restore_database______2026-04-03_0233_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0239_restore_database______2026-04-03_0233_update_student____ (原操作: restore_database - 恢复到版本2026-04-03_0233_update_student____)"
+    },
+    {
+      "id": "2026-04-03_0241_update_student____",
+      "timestamp": "2026-04-03T02:41:15.296Z",
+      "file": "2026-04-03_0241_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:33:22"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "inactive",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:41:15"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0239_restore_database______2026-04-03_0233_update_student____",
+      "timestamp": "2026-04-03T02:39:01.823Z",
+      "file": "2026-04-03_0239_restore_database______2026-04-03_0233_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0233_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0233_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0233_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0233_update_student____",
+      "timestamp": "2026-04-03T02:33:22.336Z",
+      "file": "2026-04-03_0233_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            2,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:33:03"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:33:22"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0233_restore_database______2026-04-03_0232_restore_database______2026-04-03_0232_update_student____",
+      "timestamp": "2026-04-03T02:33:14.280Z",
+      "file": "2026-04-03_0233_restore_database______2026-04-03_0232_restore_database______2026-04-03_0232_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0232_restore_database______2026-04-03_0232_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0232_restore_database______2026-04-03_0232_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0232_restore_database______2026-04-03_0232_update_student____ (原操作: restore_database - 恢复到版本2026-04-03_0232_update_student____)"
+    },
+    {
+      "id": "2026-04-03_0233_restore_database______2026-04-03_0233_update_student____",
+      "timestamp": "2026-04-03T02:33:08.227Z",
+      "file": "2026-04-03_0233_restore_database______2026-04-03_0233_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0233_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0233_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0233_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0233_update_student____",
+      "timestamp": "2026-04-03T02:33:03.215Z",
+      "file": "2026-04-03_0233_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:32:23"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1,
+            2
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:33:03"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0232_restore_database______2026-04-03_0232_update_student____",
+      "timestamp": "2026-04-03T02:32:52.033Z",
+      "file": "2026-04-03_0232_restore_database______2026-04-03_0232_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0232_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0232_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0232_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0232_restore_database______2026-04-03_0232_update_student____",
+      "timestamp": "2026-04-03T02:32:42.696Z",
+      "file": "2026-04-03_0232_restore_database______2026-04-03_0232_update_student____.db",
+      "size": 4096,
+      "operation": "restore_database",
+      "table": "all",
+      "record_id": 0,
+      "record_name": "恢复到版本2026-04-03_0232_update_student____",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "current_state": "当前数据库状态"
+        },
+        "after": {
+          "target_version": "2026-04-03_0232_update_student____"
+        }
+      },
+      "description": "恢复到版本: 2026-04-03_0232_update_student____ (原操作: update_student - 陈明远)"
+    },
+    {
+      "id": "2026-04-03_0232_update_student____",
+      "timestamp": "2026-04-03T02:32:23.098Z",
+      "file": "2026-04-03_0232_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            2,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:32:02"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:32:23"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0232_update_student____",
+      "timestamp": "2026-04-03T02:32:02.543Z",
+      "file": "2026-04-03_0232_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 01:57:14"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1,
+            2
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 02:32:02"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0157_update_student____",
+      "timestamp": "2026-04-03T01:57:14.949Z",
+      "file": "2026-04-03_0157_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            2,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 01:57:00"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 01:57:14"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-03_0157_update_student____",
+      "timestamp": "2026-04-03T01:57:00.957Z",
+      "file": "2026-04-03_0157_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "陈明远",
+      "user": "admin",
+      "changes": {
+        "before": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            1,
+            9
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-02 11:21:23"
+        },
+        "after": {
+          "id": 1,
+          "name": "陈明远",
+          "student_no": "20240001",
+          "class_name": "前端2401班",
+          "phone": "13864409459",
+          "email": "student1@example.com",
+          "status": "active",
+          "course_ids": [
+            9,
+            1,
+            2
+          ],
+          "created_at": "2026-04-02 09:37:20",
+          "updated_at": "2026-04-03 01:57:00"
+        }
+      },
+      "description": "更新学生信息: 陈明远 (20240001)"
+    },
+    {
+      "id": "2026-04-02_1113_update_student____",
+      "timestamp": "2026-04-02T11:13:00.000Z",
+      "file": "2026-04-02_1113_update_student____.db",
+      "size": 4096,
+      "operation": "update_student",
+      "table": "students",
+      "record_id": 1,
+      "record_name": "学生张三",
+      "user": "admin",
+      "description": "更新学生信息：修改班级和联系方式",
+      "changes": {
+        "before": {
+          "name": "学生张三",
+          "class_name": "前端2401班",
+          "phone": "13800000001",
+          "status": "active"
+        },
+        "after": {
+          "name": "学生张三",
+          "class_name": "前端2402班",
+          "phone": "13800000002",
+          "status": "active"
+        }
+      }
+    },
+    {
+      "id": "2026-04-02_1121_update_student____",
+      "timestamp": "2026-04-02T11:21:00.000Z",
+      "file": "2026-04-02_1121_update_student____.db",
+      "size": 4096,
+      "operation": "create_student",
+      "table": "students",
+      "record_id": 2,
+      "record_name": "新学生李四",
+      "user": "admin",
+      "description": "创建新学生",
+      "changes": {
+        "before": null,
+        "after": {
+          "name": "新学生李四",
+          "student_no": "20240021",
+          "class_name": "后端2401班",
+          "phone": "13800000003",
+          "status": "active"
+        }
+      }
+    }
+  ]
+}

@@ -58,9 +58,16 @@ func calculateTierCost(usage float64) float64 {
 // 低谷时段: (22:00-次日8:00) 不包括8:00
 // 平段: 其他时间或无效时间
 func getTimeFactor(timeStr string) float64 {
-	// 解析时间字符串，格式为 "HH:MM"
+	// 解析时间字符串，支持 "HH:MM" 和 "HH：MM"（中文冒号）
 	var hour, minute int
+	
+	// 先尝试英文冒号格式
 	n, err := fmt.Sscanf(timeStr, "%d:%d", &hour, &minute)
+	
+	// 如果英文冒号解析失败，尝试中文冒号
+	if n != 2 || err != nil {
+		n, err = fmt.Sscanf(timeStr, "%d：%d", &hour, &minute)
+	}
 	
 	// 检查解析是否成功
 	if n != 2 || err != nil {
@@ -103,16 +110,78 @@ func calculateTotalCost(usage float64, timeStr string) float64 {
 	return baseCost * timeFactor
 }
 
-// 获取用户输入
+// 验证用电量输入
+func validateUsage(usage float64) (bool, string) {
+	if usage < 0 {
+		return false, "错误：用电量不能为负数"
+	}
+	// 可以添加其他验证，如最大值限制
+	if usage > 10000 {
+		return false, "错误：用电量过大，请检查输入"
+	}
+	return true, ""
+}
+
+// 验证时间格式
+func validateTime(timeStr string) (bool, string, int, int) {
+	var hour, minute int
+	
+	// 先尝试英文冒号格式
+	n, err := fmt.Sscanf(timeStr, "%d:%d", &hour, &minute)
+	
+	// 如果英文冒号解析失败，尝试中文冒号
+	if n != 2 || err != nil {
+		n, err = fmt.Sscanf(timeStr, "%d：%d", &hour, &minute)
+	}
+	
+	// 检查解析是否成功
+	if n != 2 || err != nil {
+		return false, "错误：时间格式不正确，请使用 HH:MM 格式（如 14:30）", 0, 0
+	}
+	
+	// 验证时间范围
+	if hour < 0 || hour > 23 {
+		return false, "错误：小时必须在 0-23 之间", hour, minute
+	}
+	if minute < 0 || minute > 59 {
+		return false, "错误：分钟必须在 0-59 之间", hour, minute
+	}
+	
+	return true, "", hour, minute
+}
+
+// 获取用户输入（带验证）
 func getUserInput() (float64, string) {
 	var usage float64
 	var timeStr string
+	var valid bool
+	var message string
 	
-	fmt.Print("请输入用电量（度）: ")
-	fmt.Scanln(&usage)
+	// 获取并验证用电量
+	for {
+		fmt.Print("请输入用电量（度）: ")
+		fmt.Scanln(&usage)
+		
+		valid, message = validateUsage(usage)
+		if valid {
+			break
+		}
+		fmt.Println(message)
+		fmt.Println("请重新输入。")
+	}
 	
-	fmt.Print("请输入用电时段（格式 HH:MM，如 14:30）: ")
-	fmt.Scanln(&timeStr)
+	// 获取并验证时间
+	for {
+		fmt.Print("请输入用电时段（格式 HH:MM，如 14:30）: ")
+		fmt.Scanln(&timeStr)
+		
+		valid, message, _, _ = validateTime(timeStr)
+		if valid {
+			break
+		}
+		fmt.Println(message)
+		fmt.Println("请重新输入。")
+	}
 	
 	return usage, timeStr
 }

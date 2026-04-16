@@ -1,0 +1,102 @@
+{
+  "total_targets": 9,
+  "success_count": 5,
+  "failure_count": 4,
+  "success_rate": 55.55555555555556,
+  "total_duration": 12756410400,
+  "avg_latency": 1121787480,
+  "max_latency": 5255255800,
+  "min_latency": 21169900,
+  "slowest_target": {
+    "name": "慢速响应模拟",
+    "address": "https://httpbin.org/delay/5",
+    "success": true,
+    "latency": 5255255800,
+    "status_code": 200,
+    "timestamp": "2026-04-16T19:20:42.0486491+08:00",
+    "retries": 1
+  },
+  "results": [
+    {
+      "name": "百度搜索",
+      "address": "https://www.baidu.com",
+      "success": true,
+      "latency": 103990800,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:20:35.5479395+08:00",
+      "retries": 0
+    },
+    {
+      "name": "网易首页",
+      "address": "https://www.163.com",
+      "success": true,
+      "latency": 82258400,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:20:35.5479395+08:00",
+      "retries": 0
+    },
+    {
+      "name": "GitHub",
+      "address": "https://github.com",
+      "success": false,
+      "latency": 5999683200,
+      "error": "请求失败: Get \"https://github.com\": context deadline exceeded",
+      "timestamp": "2026-04-16T19:20:35.5484755+08:00",
+      "retries": 0
+    },
+    {
+      "name": "MySQL服务",
+      "address": "localhost:3306",
+      "success": true,
+      "latency": 21169900,
+      "timestamp": "2026-04-16T19:20:35.5484755+08:00",
+      "retries": 0
+    },
+    {
+      "name": "SSH服务",
+      "address": "localhost:22",
+      "success": false,
+      "latency": 21169900,
+      "error": "连接失败: dial tcp 127.0.0.1:22: connectex: No connection could be made because the target machine actively refused it.",
+      "timestamp": "2026-04-16T19:20:35.5484755+08:00",
+      "retries": 0
+    },
+    {
+      "name": "无效服务",
+      "address": "https://not-exist-domain-123.com",
+      "success": false,
+      "latency": 452200,
+      "error": "请求失败: Get \"https://not-exist-domain-123.com\": dial tcp: lookup not-exist-domain-123.com: no such host",
+      "timestamp": "2026-04-16T19:20:36.0791433+08:00",
+      "retries": 1
+    },
+    {
+      "name": "B站API",
+      "address": "https://api.bilibili.com/x/web-interface/nav",
+      "success": true,
+      "latency": 146262500,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:20:35.5484755+08:00",
+      "retries": 0
+    },
+    {
+      "name": "Raw文本文件",
+      "address": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
+      "success": false,
+      "latency": 6000219200,
+      "error": "请求失败: Get \"https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt\": context deadline exceeded",
+      "timestamp": "2026-04-16T19:20:35.5479395+08:00",
+      "retries": 0
+    },
+    {
+      "name": "慢速响应模拟",
+      "address": "https://httpbin.org/delay/5",
+      "success": true,
+      "latency": 5255255800,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:20:42.0486491+08:00",
+      "retries": 1
+    }
+  ],
+  "generated_at": "2026-04-16T19:20:48.3043499+08:00"
+}

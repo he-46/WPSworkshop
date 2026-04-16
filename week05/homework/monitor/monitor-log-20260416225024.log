@@ -1,0 +1,40 @@
+{
+  "total_targets": 2,
+  "success_count": 1,
+  "failure_count": 1,
+  "success_rate": 50,
+  "total_duration": 1464609700,
+  "avg_latency": 463346100,
+  "max_latency": 463346100,
+  "min_latency": 463346100,
+  "slowest_target": {
+    "name": "百度测试",
+    "address": "https://www.baidu.com",
+    "success": true,
+    "latency": 463346100,
+    "status_code": 200,
+    "timestamp": "2026-04-16T22:50:23.0608518+08:00",
+    "retries": 0
+  },
+  "results": [
+    {
+      "name": "百度测试",
+      "address": "https://www.baidu.com",
+      "success": true,
+      "latency": 463346100,
+      "status_code": 200,
+      "timestamp": "2026-04-16T22:50:23.0608518+08:00",
+      "retries": 0
+    },
+    {
+      "name": "本地测试端口",
+      "address": "localhost:8080",
+      "success": false,
+      "latency": 504000,
+      "error": "连接失败: dial tcp 127.0.0.1:8080: connectex: No connection could be made because the target machine actively refused it.",
+      "timestamp": "2026-04-16T22:50:23.5872744+08:00",
+      "retries": 1
+    }
+  ],
+  "generated_at": "2026-04-16T22:50:24.5244246+08:00"
+}

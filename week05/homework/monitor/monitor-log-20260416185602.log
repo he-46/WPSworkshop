@@ -1,0 +1,31 @@
+{
+  "total_targets": 2,
+  "success_count": 0,
+  "failure_count": 2,
+  "success_rate": 0,
+  "total_duration": 522318700,
+  "avg_latency": 0,
+  "max_latency": 0,
+  "min_latency": 0,
+  "results": [
+    {
+      "name": "Google测试",
+      "address": "https://www.google.com",
+      "success": false,
+      "latency": 67737800,
+      "error": "请求失败: Get \"https://www.google.com\": read tcp 10.79.158.111:1742-\u003e69.171.235.22:443: wsarecv: An existing connection was forcibly closed by the remote host.",
+      "timestamp": "2026-04-16T18:56:01.9332344+08:00",
+      "retries": 0
+    },
+    {
+      "name": "本地HTTP测试",
+      "address": "http://localhost:8080",
+      "success": false,
+      "latency": 507800,
+      "error": "请求失败: Get \"http://localhost:8080\": dial tcp 127.0.0.1:8080: connectex: No connection could be made because the target machine actively refused it.",
+      "timestamp": "2026-04-16T18:56:02.4545427+08:00",
+      "retries": 1
+    }
+  ],
+  "generated_at": "2026-04-16T18:56:02.4550505+08:00"
+}

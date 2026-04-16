@@ -1,0 +1,17 @@
+{
+  "timeout": 5,
+  "targets": [
+    {
+      "name": "百度测试",
+      "address": "https://www.baidu.com",
+      "protocol": "http",
+      "expect_code": 200
+    },
+    {
+      "name": "本地测试端口",
+      "address": "localhost:8080",
+      "protocol": "tcp",
+      "retry_count": 1
+    }
+  ]
+}

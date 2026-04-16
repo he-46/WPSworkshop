@@ -1,0 +1,102 @@
+{
+  "total_targets": 9,
+  "success_count": 5,
+  "failure_count": 4,
+  "success_rate": 55.55555555555556,
+  "total_duration": 10502268800,
+  "avg_latency": 124499500,
+  "max_latency": 311992300,
+  "min_latency": 19439000,
+  "slowest_target": {
+    "name": "GitHub",
+    "address": "https://github.com",
+    "success": true,
+    "latency": 311992300,
+    "status_code": 200,
+    "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+    "retries": 0
+  },
+  "results": [
+    {
+      "name": "百度搜索",
+      "address": "https://www.baidu.com",
+      "success": true,
+      "latency": 100694200,
+      "status_code": 200,
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "网易首页",
+      "address": "https://www.163.com",
+      "success": true,
+      "latency": 65516300,
+      "status_code": 200,
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "GitHub",
+      "address": "https://github.com",
+      "success": true,
+      "latency": 311992300,
+      "status_code": 200,
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "MySQL服务",
+      "address": "localhost:3306",
+      "success": true,
+      "latency": 19439000,
+      "timestamp": "2026-04-16T18:59:25.7627063+08:00",
+      "retries": 0
+    },
+    {
+      "name": "SSH服务",
+      "address": "localhost:22",
+      "success": false,
+      "latency": 18924200,
+      "error": "连接失败: dial tcp 127.0.0.1:22: connectex: No connection could be made because the target machine actively refused it.",
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "无效服务",
+      "address": "https://not-exist-domain-123.com",
+      "success": false,
+      "latency": 0,
+      "error": "请求失败: Get \"https://not-exist-domain-123.com\": dial tcp: lookup not-exist-domain-123.com: no such host",
+      "timestamp": "2026-04-16T18:59:26.2833068+08:00",
+      "retries": 1
+    },
+    {
+      "name": "B站API",
+      "address": "https://api.bilibili.com/x/web-interface/nav",
+      "success": true,
+      "latency": 124855700,
+      "status_code": 200,
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "Raw文本文件",
+      "address": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
+      "success": false,
+      "latency": 3000526700,
+      "error": "请求失败: Get \"https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt\": context deadline exceeded",
+      "timestamp": "2026-04-16T18:59:25.7632211+08:00",
+      "retries": 0
+    },
+    {
+      "name": "慢速响应模拟",
+      "address": "https://httpbin.org/delay/5",
+      "success": false,
+      "latency": 3000553600,
+      "error": "请求失败: Get \"https://httpbin.org/delay/5\": context deadline exceeded",
+      "timestamp": "2026-04-16T18:59:33.2644215+08:00",
+      "retries": 2
+    }
+  ],
+  "generated_at": "2026-04-16T18:59:36.2649751+08:00"
+}

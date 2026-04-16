@@ -1,0 +1,92 @@
+{
+  "total_targets": 8,
+  "success_count": 7,
+  "failure_count": 1,
+  "success_rate": 87.5,
+  "total_duration": 10002028800,
+  "avg_latency": 765047728,
+  "max_latency": 4589209400,
+  "min_latency": 24378200,
+  "slowest_target": {
+    "name": "慢速响应模拟",
+    "address": "https://httpbin.org/delay/3",
+    "success": true,
+    "latency": 4589209400,
+    "status_code": 200,
+    "timestamp": "2026-04-16T19:16:02.0753035+08:00",
+    "retries": 0
+  },
+  "results": [
+    {
+      "name": "百度搜索",
+      "address": "https://www.baidu.com",
+      "success": true,
+      "latency": 144083500,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:16:02.0748004+08:00",
+      "retries": 0
+    },
+    {
+      "name": "网易首页",
+      "address": "https://www.163.com",
+      "success": true,
+      "latency": 86558400,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:16:02.0753035+08:00",
+      "retries": 0
+    },
+    {
+      "name": "GitHub",
+      "address": "https://github.com",
+      "success": false,
+      "latency": 10000926300,
+      "error": "请求失败: Get \"https://github.com\": context deadline exceeded",
+      "timestamp": "2026-04-16T19:16:02.0753035+08:00",
+      "retries": 0
+    },
+    {
+      "name": "MySQL服务",
+      "address": "localhost:3306",
+      "success": true,
+      "latency": 24378200,
+      "timestamp": "2026-04-16T19:16:02.0748004+08:00",
+      "retries": 0
+    },
+    {
+      "name": "本地TCP服务",
+      "address": "localhost:33331",
+      "success": true,
+      "latency": 24378200,
+      "timestamp": "2026-04-16T19:16:02.0748004+08:00",
+      "retries": 0
+    },
+    {
+      "name": "B站API",
+      "address": "https://api.bilibili.com/x/web-interface/nav",
+      "success": true,
+      "latency": 162528600,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:16:02.0753035+08:00",
+      "retries": 0
+    },
+    {
+      "name": "Raw文本文件",
+      "address": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
+      "success": true,
+      "latency": 324197800,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:16:02.0748004+08:00",
+      "retries": 0
+    },
+    {
+      "name": "慢速响应模拟",
+      "address": "https://httpbin.org/delay/3",
+      "success": true,
+      "latency": 4589209400,
+      "status_code": 200,
+      "timestamp": "2026-04-16T19:16:02.0753035+08:00",
+      "retries": 0
+    }
+  ],
+  "generated_at": "2026-04-16T19:16:12.0762298+08:00"
+}

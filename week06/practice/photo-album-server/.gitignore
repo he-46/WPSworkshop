@@ -1,0 +1,25 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads directory
+uploads/
+
+# Environment variables
+.env
+
+# Go binaries
+photo-album-server.exe
+photo-album-server
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -10,17 +10,21 @@
 
 ## 开发任务索引
 
-- [x] 项目目录结构搭建
-- [x] 后端 Go 项目初始化（Gin + GORM + JWT）
-- [x] 数据库设计与初始化脚本（docs/init.sql）
-- [x] 用户认证模块（注册/登录，bcrypt 加密，JWT Token）
-- [x] AI 查词服务（DeepSeek / 通义千问 API 对接）
-- [x] 单词 CRUD 业务逻辑（查词、保存、分页列表、软删除）
-- [x] 前端 Vanilla JS 页面开发（Vite 构建）
-- [x] 跨域处理（Vite proxy 开发环境 + Nginx 生产环境）
-- [x] Docker 多阶段构建（backend + frontend）
-- [x] Docker Compose 三服务编排（db + backend + frontend）
-- [x] 文档编写（README.md / api.md / db.md）
+- [✓] 项目目录结构搭建
+- [✓] 后端 Go 项目初始化（Gin + GORM + JWT）
+- [✓] 数据库设计与初始化脚本（docs/init.sql）
+- [✓] 用户认证模块（注册/登录，bcrypt 加密，JWT Token）
+- [✓] AI 查词服务（DeepSeek / 通义千问 API 对接）
+- [✓] 单词 CRUD 业务逻辑（查词、保存、分页列表、软删除）
+- [✓] 前端 Vanilla JS 页面开发（Vite 构建）
+- [✓] 跨域处理（Vite proxy 开发环境 + Nginx 生产环境）
+- [✓] Docker 多阶段构建（backend + frontend）
+- [✓] Docker Compose 三服务编排（db + backend + frontend）
+- [✓] 文档编写（README.md / api.md / db.md）
+- [✓] Docker 镜像构建加速（goproxy.cn + npmmirror.com）
+- [✓] 本地 MySQL 端口冲突处理（3306 → 3307）
+- [✓] Go 版本升级（1.21 → 1.25）
+- [✓] 全流程验证（构建 → 启动 → API 响应 → 前端页面）
 
 ## 架构图
 
@@ -159,11 +163,14 @@ docker-compose up -d
 ```
 
 启动过程将自动完成以下操作：
-1. 构建后端 Go 应用镜像
-2. 构建前端静态资源镜像
+1. 构建后端 Go 应用镜像（Go 1.25，使用 `goproxy.cn` 镜像加速）
+2. 构建前端静态资源镜像（Node 18 + Nginx，使用 `npmmirror.com` 镜像加速）
 3. 启动 MySQL 8.0 并执行初始化脚本建表
 4. 启动后端 API 服务
 5. 启动 Nginx 反向代理
+
+> **注意**：如果本地已运行 MySQL 服务（如 MySQL57），Docker 容器的 3306 端口映射会冲突。  
+> 解决方案：修改 `docker-compose.yml` 中 db 服务的端口映射为 `"3307:3306"`，或先停止本地 MySQL 服务。
 
 ### 5. 访问应用
 
@@ -172,6 +179,14 @@ docker-compose up -d
 ```
 http://localhost
 ```
+
+## 服务端口映射
+
+| 服务 | 容器内端口 | 宿主机端口 | 说明 |
+|------|-----------|-----------|------|
+| **db** (MySQL) | 3306 | 3307 | 若本地无 MySQL 冲突可改回 3306 |
+| **backend** (Go/Gin) | 8080 | 8080 | REST API |
+| **frontend** (Nginx) | 80 | 80 | 静态资源 + API 反向代理 |
 
 ## 开发模式（不使用 Docker）
 

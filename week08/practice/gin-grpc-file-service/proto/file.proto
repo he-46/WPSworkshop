@@ -1,0 +1,65 @@
+syntax = "proto3";
+
+package file;
+
+option go_package = "gin-grpc-file-service/proto/gen;filepb";
+
+// FileService 定义文件服务
+service FileService {
+  // SaveFile 保存文件记录
+  rpc SaveFile (SaveFileRequest) returns (SaveFileResponse);
+  // GetFile 查询单个文件记录
+  rpc GetFile (GetFileRequest) returns (GetFileResponse);
+  // ListFiles 查询文件列表
+  rpc ListFiles (ListFilesRequest) returns (ListFilesResponse);
+}
+
+// 文件信息
+message FileInfo {
+  int64 id = 1;
+  string original_name = 2;
+  string stored_name = 3;
+  string path = 4;
+  string hash = 5;
+  int64 size = 6;
+  string mime_type = 7;
+  string created_at = 8;
+  string updated_at = 9;
+}
+
+// 保存文件请求
+message SaveFileRequest {
+  string original_name = 1;
+  string stored_name = 2;
+  string path = 3;
+  string hash = 4;
+  int64 size = 5;
+  string mime_type = 6;
+}
+
+// 保存文件响应
+message SaveFileResponse {
+  FileInfo file = 1;
+}
+
+// 查询单个文件请求
+message GetFileRequest {
+  int64 id = 1;
+}
+
+// 查询单个文件响应
+message GetFileResponse {
+  FileInfo file = 1;
+}
+
+// 查询文件列表请求
+message ListFilesRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+}
+
+// 查询文件列表响应
+message ListFilesResponse {
+  repeated FileInfo files = 1;
+  int32 total = 2;
+}
